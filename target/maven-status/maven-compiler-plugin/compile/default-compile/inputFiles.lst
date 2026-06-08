@@ -1,3 +1,6 @@
 /Users/monukaswan/Documents/ipo-management-platform/src/main/java/com/ipo/ipomanagementplatform/IpoManagementPlatformApplication.java
+/Users/monukaswan/Documents/ipo-management-platform/src/main/java/com/ipo/ipomanagementplatform/dto/CompanyRequestDto.java
+/Users/monukaswan/Documents/ipo-management-platform/src/main/java/com/ipo/ipomanagementplatform/dto/CompanyResponseDto.java
 /Users/monukaswan/Documents/ipo-management-platform/src/main/java/com/ipo/ipomanagementplatform/entity/Company.java
 /Users/monukaswan/Documents/ipo-management-platform/src/main/java/com/ipo/ipomanagementplatform/entity/CompanySector.java
+/Users/monukaswan/Documents/ipo-management-platform/src/main/java/com/ipo/ipomanagementplatform/mapper/CompanyMapper.java

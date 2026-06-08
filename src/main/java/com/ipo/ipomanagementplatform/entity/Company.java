@@ -54,4 +54,6 @@ public class Company {
     public void preUpdate() {
         updatedAt = LocalDateTime.now();
     }
+
+
 }

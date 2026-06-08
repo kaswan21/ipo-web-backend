@@ -1,3 +1,6 @@
-com/ipo/ipomanagementplatform/IpoManagementPlatformApplication.class
-com/ipo/ipomanagementplatform/entity/Company.class
 com/ipo/ipomanagementplatform/entity/CompanySector.class
+com/ipo/ipomanagementplatform/mapper/CompanyMapper.class
+com/ipo/ipomanagementplatform/IpoManagementPlatformApplication.class
+com/ipo/ipomanagementplatform/dto/CompanyResponseDto.class
+com/ipo/ipomanagementplatform/entity/Company.class
+com/ipo/ipomanagementplatform/dto/CompanyRequestDto.class
